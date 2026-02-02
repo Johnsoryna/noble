@@ -1,0 +1,29 @@
+{
+  "strategy_name": "FreqaiExampleStrategy",
+  "params": {
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 3
+    },
+    "buy": {
+      "buy_threshold": 0.026,
+      "sell_threshold": -0.017
+    },
+    "roi": {
+      "0": 0.208,
+      "11": 0.067,
+      "28": 0.031,
+      "95": 0
+    },
+    "stoploss": {
+      "stoploss": -0.083
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-02-02 21:49:07.707908+00:00"
+}
